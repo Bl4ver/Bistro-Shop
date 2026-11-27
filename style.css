@@ -1,6 +1,7 @@
 :root {
   color-scheme: light dark;
   --bg: light-dark(#f2f3ef, #14161a);
+  --bg-alt: light-dark(#e7e9e2, #1a1d22);
   --card: light-dark(#ffffff, #1c1f23);
   --ink: light-dark(#16181a, #eceee9);
   --mute: light-dark(#555c63, #9ba2a9);
@@ -626,6 +627,11 @@ label {
 }
 
 /* Kisbolt & Rólunk */
+#bolt {
+  background: var(--bg-alt);
+  border-block: 1px solid var(--line);
+}
+
 .shelf {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
